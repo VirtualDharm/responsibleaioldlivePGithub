@@ -36,7 +36,7 @@ const AppFooter: React.FC = () => {
             >
               SAS One
             </a>
-            Version 1.0.0
+            Version 1.2.0
           </div>
         </div>
 
