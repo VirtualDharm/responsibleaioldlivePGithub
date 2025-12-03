@@ -1,0 +1,5 @@
+{
+  "name": "Responsible AI Suite",
+  "description": "An integrated suite of tools to help developers build AI that is Ethical, Responsible, Resilient, Explainable & Compliant. Includes a guided chat, risk assessor, code analysis, responsible code generator, and more.",
+  "requestFramePermissions": []
+}
